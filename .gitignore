@@ -1,0 +1,27 @@
+# Bundled app / PyInstaller output
+**/_internal/
+*.spec
+
+# Generated data products
+#Ta_AllFiles_Jan2026/Processed CSVs/
+
+# Data parent folder
+Ta_AllFiles_Jan2026/
+
+# Generated data products
+June2026*/
+
+# Python noise
+__pycache__/
+*.pyc
+
+USCGA*/
+
+#Claude outputs
+row0_dumps*/
+
+#Claude permissions
+.claude/
+
+# Other program
+Beamline*/
