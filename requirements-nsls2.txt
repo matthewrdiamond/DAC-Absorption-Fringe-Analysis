@@ -1,0 +1,15 @@
+# NSLS2 analysis environment — pip equivalent (for venv/pip users).
+# Recreate with:
+#   python -m venv .venv && .venv\Scripts\activate
+#   pip install -r requirements-nsls2.txt
+#
+# Versions match the conda NSLS2 env as of 2026-08-03 (Python 3.14).
+# Conda is the reference install; see environment-nsls2.yml.
+numpy==2.4.2
+scipy==1.17.0
+matplotlib==3.10.8
+pandas==3.0.0
+openpyxl==3.1.5
+PyQt6==6.10.2
+ipython==9.7.0
+more-itertools==10.8.0

@@ -1,0 +1,22 @@
+# NSLS2 analysis environment (cross-platform, unpinned).
+# Recreate with:
+#   conda env create -f environment-nsls2.yml
+#   conda activate NSLS2
+#
+# For an exact byte-for-byte reproduction of the original Windows env,
+# use environment-nsls2-lock-win64.yml instead.
+name: NSLS2
+channels:
+  - defaults
+dependencies:
+  - python=3.14
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - openpyxl
+  - pyqt          # PyQt6 — required by the FFT/defringe GUI
+  - ipython
+  - pip
+  - pip:
+      - more-itertools
